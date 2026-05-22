@@ -1,0 +1,1 @@
+export const BASE_URL: string = 'https://task-manager-server-6lr9.onrender.com' 
